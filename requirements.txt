@@ -1,0 +1,7 @@
+numpy>=2.0
+matplotlib
+pytest
+
+# Optional: only needed for the Aer comparison (main.py --aer)
+qiskit
+qiskit-aer
