@@ -60,7 +60,7 @@ Qubit 0 is the least significant bit (LSB) and qubit 1 is the most significant b
 | `deutsch.py` | Algorithm, oracles, multi-shot simulation and plotting |
 | `deutsch_aer.py` | The same algorithm on Qiskit Aer |
 | `tests/` | Tests for the simulator, the algorithm and the Aer comparison |
-| `EE225_Phase2_final.ipynb` | Original notebook with explanations and plots |
+| `project.ipynb` | Original notebook with explanations and plots |
 
 ## Tests
 
