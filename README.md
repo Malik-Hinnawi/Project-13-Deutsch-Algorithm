@@ -1,6 +1,6 @@
 # Deutsch Algorithm
 
-EE 225 project: a simulation of the Deutsch algorithm on a two-qubit circuit simulator written from scratch in NumPy, checked against Qiskit's Aer simulator.
+Project Desciption: simulation of the Deutsch algorithm on a two-qubit circuit simulator written from scratch in NumPy, checked against Qiskit's Aer simulator.
 
 Given a function f: {0, 1} → {0, 1}, the algorithm decides whether f is **constant** (f(0) = f(1)) or **balanced** (f(0) ≠ f(1)) with a single oracle call. Classically, this takes two evaluations of f.
 
